@@ -1,0 +1,11 @@
+# 大体积原始数据集与二进制模型文件不入库（可通过各项目 src/download_data.py 一键复现）
+**/data/raw/*.csv
+**/data/raw/*.csv.gz
+**/data/raw/*.parquet
+**/data/processed/*.parquet
+**/data/processed/*.joblib
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+INTERVIEW_PLAYBOOK.md
